@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 Full-Stack Developer | Frontend & Backend Enthusiast | Tech Explorer<br>🚀 Passionate about building user-centric web applications with clean, scalable code.<br>🎨 Skilled in React, Vue.js, JavaScript, and HTML/CSS for crafting modern, responsive UIs.<br>⚙️ Proficient in  Spring, SpringBoot, and Mysql for creating robust backend systems.<br>💡 Always exploring new frameworks, technologies, and the latest trends in both frontend and backend development.<br>🌍 Committed to creating seamless and efficient full-stack solutions that enhance user experience and business growth.<br><br>📚 Always learning. Always improving.<br>📈 Let's build something amazing together!<br><br>
+💻 Full-Stack Developer | Frontend & Backend Enthusiast | Tech Explorer<br>🚀 Passionate about building user-centric web applications with clean, scalable code.<br>🎨 Skilled in  JavaScript, and HTML/CSS for crafting modern, responsive UIs.<br>⚙️ Proficient in  Spring, SpringBoot, and Mysql for creating robust backend systems.<br>💡 Always exploring new frameworks, technologies, and the latest trends in both frontend and backend development.<br>🌍 Committed to creating seamless and efficient full-stack solutions that enhance user experience and business growth.<br><br>📚 Always learning. Always improving.<br>📈 Let's build something amazing together!<br><br>
 
 
 ## 🌐 Socials:
